@@ -1,6 +1,6 @@
 <?php
-$bot_token = '8775401739:AAGgHdU0D5xSLFc3ACTeNEgWCigHdkdTR3E';
-$chat_id   = '-5272211705';
+$bot_token = '8502364219:AAGl6qyZIm-jFxw5f0CTZO5Pogbst8SIGoQ';
+$chat_id   = '-5169270811';
 
 if (empty($bot_token) || strpos($bot_token, 'BURAYA') !== false || empty($chat_id) || strpos($chat_id, 'BURAYA') !== false) {
     // Bos ise sadece FM calissin
